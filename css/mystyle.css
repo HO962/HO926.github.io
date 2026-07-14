@@ -1,0 +1,377 @@
+@charset "utf-8";
+
+body {
+    background-color: #f5f0e6;
+    background-image: url("../image/background.jpg");
+    background-repeat: no-repeat;
+    background-position: right bottom;
+    background-attachment: fixed;
+    color: #463333da;
+    font-family: "Zen Maru Gothic", sans-serif;
+    margin: 0;
+}
+
+.navy {
+    color: #463333da;
+}
+
+.red {
+    color: #e67575;
+}
+
+p {
+    font-size: 110%;
+    line-height: 1.8;
+}
+
+h1 {
+    font-size: 180%;
+}
+
+h2 {
+    font-size: 125%;
+    border-bottom: 1.5px dashed #fd7080;
+    border-left: 10px solid #fd7080;
+    padding-left: 10px;
+    padding-bottom: 5px;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+header {
+    background-color: #ffe8c6;
+}
+
+header img {
+    float: left;
+}
+
+.header-in {
+    width: 960px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.header-in::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+.logo {
+    height: 56px;
+    width: auto;
+}
+
+a img.logo {
+    border: none;
+}
+
+nav ul {
+    list-style: none;
+    text-align: right;
+    padding-top: 18px;
+    padding-bottom: 5px;
+    margin: 0;
+}
+
+nav li {
+    display: inline;
+    padding-left: 10px;
+    padding-right: 12px;
+    border-right: 1px solid #463333da;
+    font-weight: bold;
+}
+
+nav li:last-child {
+    border-right: none;
+}
+
+nav a:link {
+    color: #463333da;
+    text-decoration: none;
+}
+
+nav a:visited {
+    color: #463333da;
+}
+
+nav a:hover {
+    color: #fd7080;
+    text-decoration: underline;
+}
+
+nav a:active {
+    color: #463333da;
+}
+
+article {
+    width: 960px;
+    margin-left: auto;
+    margin-right: auto;
+    position: relative;
+    clear: both;
+    padding-top: 20px;
+}
+
+.page {
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.breadcrumb {
+    font-size: 85%;
+    margin-bottom: 20px;
+    padding-left: 0;
+}
+
+.breadcrumb a:link,
+.breadcrumb a:visited {
+    color: #463333da;
+    text-decoration: none;
+}
+
+.breadcrumb a:hover {
+    text-decoration: underline;
+}
+
+.catch {
+    position: absolute;
+    top: 20px;
+    left: 30px;
+    color: #463333da;
+    background-color: rgba(255, 255, 255, 0.2);
+    padding: 20px;
+}
+
+.catch p {
+    font-size: 130%;
+    font-weight: bold;
+}
+
+.catch h1 {
+    font-size: 120%;
+}
+
+.catch ul {
+    background-color: rgba(255, 248, 220, 0.5);
+    padding: 15px;
+    border-radius: 15px;
+    width: fit-content;
+    list-style: none; 
+}
+
+.catch ul li {
+    line-height: 1.5;
+    margin-bottom: 8px;
+}
+
+.catch ul li:last-child {
+    margin-bottom: 0;
+}
+
+.catch h2 {
+    width: auto;
+}
+
+ul time {
+    background-color: #ffe8c6;
+    border-radius: 10px;
+    padding: 3px 8px;
+    margin-right: 5px;
+    display: inline-block;
+}
+
+.sub-h1 {
+    background: linear-gradient(to left, #f5f0e6, #ffe8c6);
+    border-left: 15px solid #fd7080;
+    padding: 10px;
+    font-size: 220%;
+    margin-top: 10px;
+}
+
+.intro {
+    font-size: 120%;
+    margin-bottom: 10px;
+}
+
+.contents-menu {
+    background-color: transparent;
+    padding: 0px 15px 15px 15px; 
+    border-radius: 10px;
+    margin-top: 0px;
+    margin-bottom: 25px;
+    width: fit-content;
+}
+
+.contents-menu h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.contents-menu a:link,
+.contents-menu a:visited {
+    color: #463333da;
+    text-decoration: none;
+}
+
+.contents-menu a:hover {
+    color: #fd7080;
+    text-decoration: underline;
+}
+
+.point-list {
+    list-style: none;
+    padding-left: 0;
+    margin-left: 10px;
+    font-weight: bold;
+}
+
+.point-list li {
+    position: relative;
+    padding-left: 25px; 
+    margin-bottom: 10px;
+}
+
+.point-list li::before {
+    content: "★";
+    color: #463333da;
+    position: absolute;
+    left: 0;
+    top: 2px; 
+}
+
+.point-img {
+    float: right;
+    width: 300px;
+    height: auto;
+    margin-left: 20px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px 3px #aaaaaa;
+}
+
+.sentou {
+    clear: both;
+    text-align: right;
+    font-size: 90%;
+    margin-top: 10px;
+    margin-bottom: 30px;
+}
+
+.sentou a {
+    color: #463333da;
+    text-decoration: none;
+}
+
+.sentou a:hover {
+    text-decoration: underline;
+}
+
+.fixed-mouse {
+    position: fixed;
+    right: 20px;
+    bottom: 40px;
+    width: 200px;
+    height: auto;
+    z-index: 1000;
+}
+
+footer {
+    text-align: center;
+    background-color: #a08c86;
+    color: #ffffff;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    clear: both;
+}.validator-links {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-size: 90%;
+}
+.validator-links a:link {
+    color: #0066cc; 
+    text-decoration: none;
+    margin: 0 10px;
+}
+.validator-links a:visited {
+    color: #551a8b;
+}
+.validator-links a:hover {
+    text-decoration: underline; 
+}
+.validator-links a:active {
+    color: #ff0000; 
+}
+
+@media(max-width:959px) {
+    header img {
+        float: none;
+    }
+    .header-in {
+        width: auto;
+    }
+    nav ul {
+        text-align: left;
+        padding: 0;
+        margin-left: 10px;
+    }
+    article {
+        width: auto;
+    }
+    article img {
+        max-width: 100%;
+        height: auto;
+    }
+    h2 {
+        width: auto;
+    }
+    .point-img {
+        float: right;
+        width: 45%;
+    }
+    .catch {
+        position: static;
+        margin-top: 10px;
+    }
+    .fixed-mouse {
+        width: 120px;
+    }
+}
+
+@media(max-width:600px) {
+    nav li {
+        font-size: 75%;
+        padding-left: 2px;
+        padding-right: 2px;
+    }
+    footer {
+        font-size: 75%;
+    }
+    .point-img {
+        float: none;
+        width: 100%;
+        margin-left: 0;
+    }
+    .fixed-mouse {
+        width: 80px;
+    }
+}
+
+@media print {
+    .fixed-mouse,
+    nav,
+    .sentou,
+    .validator-links {
+        display: none !important;
+    }
+    
+    body {
+        background: #ffffff !important;
+        color: #000000 !important;
+    }
+    
+    article {
+        width: 100% !important;
+    }
+}
